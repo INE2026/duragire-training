@@ -24,4 +24,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/janve97/duragire-training-jve:${{ github.ref_name }}
+          tags: ghcr.io/ine2026/duragire-training:${{ github.ref_name }}
