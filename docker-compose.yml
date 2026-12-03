@@ -3,3 +3,4 @@ services:
     image: ghcr.io/ine2026/duragire-training:v0.0.2
     ports:
       - "8000:8000"
+
